@@ -6,9 +6,7 @@ The unskippable setup wizard presents a problem on stock Android 1.0/1.1 builds,
 The home and menu buttons are disabled until after the setup has been completed, this is done through a hidden setting labeled `device_provisioned` which when disabled, disables the home and menu buttons. Dream Provisioner sets this setting to true, enabling these buttons.
 
 > [!NOTE]
-> You will need [ADB](https://developer.android.com/tools/releases/platform-tools) to connect to your handset.
-> 
-> You will also need [Dream Provisioner](http://aguamarina.altervista.org/repo/dreamprovisioner.apk) to provision your handset.  
+> You will need [ADB](https://developer.android.com/tools/releases/platform-tools) on your PC to connect to your handset.
 
 Here's two ways to run the provisioner:
 
@@ -38,14 +36,14 @@ RC29 or lower is required for this due to a root shell always being open, which 
 ### Part 2: Running the provisioner
 
 > [!NOTE]
-> You will need a SIM card to be inserted into the device to bypass the initial "No SIM card" lock screen (a dummy, inactive one also works).
+> You will need [Dream Provisioner](http://aguamarina.altervista.org/repo/dreamprovisioner.apk) to be downloaded on your PC.
+> 
+> You will also need a SIM card to be inserted into the device to bypass the initial "No SIM card" lock screen (a dummy, inactive one also works).
 
-1.  On your handset, slide open the keyboard, press **enter** and then type: `setprop persist.service.adb.enable 1` and press enter again. you can tap through to the google account setup screen to see what you are typing.
-2.  This will enable your phone to connect to your computer via ADB, go to your computer's terminal and run `adb install dreamprovisioner.apk` (assuming dreamprovisioner.apk is in the same directory as ADB).
-3.  Then, run the command ```adb shell am start -a android.intent.action.MAIN -n com.aguamarina.provisioner/.Provision``` to start the Dream Provisioner on your handset, which can guide you through the next steps, or you can continue reading here.
-4.  Press the provision button on your handset's screen.
-
-Now you should be able to use your G1 properly as you please, if you see a notification saying setup isn't finished, you can ignore it and continue using your device either way.
+1. On your handset, slide open the keyboard, press **Enter** and then type: `setprop persist.service.adb.enable 1`, then press **Enter** again. You can tap through to the Google Account setup screen to see what you are typing. This will enable your phone to connect to your computer via ADB.
+2. Go to your computer's terminal and run `adb install dreamprovisioner.apk` (assuming "dreamprovisioner.apk" is in the same directory as ADB).
+3. Run the command ```adb shell am start -a android.intent.action.MAIN -n com.aguamarina.provisioner/.Provision``` to start the Dream Provisioner app on your handset.
+4. Press the "Provision device" button on your handset's screen.
 
 ## Method 2: Browser exploit [FOR ANY OTHER BUILDS WITHOUT ROOT OR SHELL EXPLOIT]
 
@@ -78,7 +76,7 @@ First, on your PC you have to open a separate root shell on the device. Assuming
 > To get it on Windows, you can enable the "Telnet Client" component from the "Turn Windows features on or off" dialog (use the search bar to find it).
 
 1. Connect the device to a PC using ADB.
-2. On the device's keyboard, press Enter once, type out `telnetd` on the keyboard and press Enter again.
+2. On the device's keyboard, press **Enter** once, type out `telnetd` on the keyboard and press **Enter** again.
 3. On the PC, to open a root shell on the phone:
 ```
 adb forward tcp:2323 tcp:23
