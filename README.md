@@ -1,7 +1,7 @@
 # Dream Provisioner
 The Dream Provisioner is a tool for provisioning T-Mobile G1 devices.
 
-The unskippable setup wizard presents a problem on stock Android 1.0/1.1 builds, since you can't use the phone without completing it, and you likely can't complete it as of 2023.
+The unskippable setup wizard presents a problem on stock Android 1.0/1.1 builds, since you can't use the phone without completing it, and you can't complete it as of 2023. Even a real account with an app-specific password gets rejected by Google's servers.
 
 The home and menu buttons are disabled until after the setup has been completed, this is done through a hidden setting labeled `device_provisioned` which when disabled, disables the home and menu buttons. Dream Provisioner sets this setting to true, enabling these buttons.
 
@@ -107,6 +107,9 @@ You should see a "SUCCESS: Enjoy the shell!" message and a `#` identifier if suc
 
 From here, to permanently bypass the setup, use the method that best suits you, depending on whether you want to modify system files:
 
+> [!WARNING]
+> Only do this after the device has been provisioned using the provisioner!
+
 ### Method 1: Remove `SetupWizard`: Easiest, but modifies `/system`.
 
 On the root shell, run:
@@ -121,8 +124,8 @@ The phone should reboot with no setup wizard and leftovers from it in sight.
 
 ### Method 2: Disable `SetupWizardActivity` from "packages.xml": More steps, but only touches the `/data` partition.
 
-> [!WARNING]
-> Only do this after the device has been provisioned using the provisioner!
+> [!NOTE]
+> This has to be re-done after a factory reset of the device.
 
 1. From a regular terminal, pull the "packages.xml" file: `adb pull /data/system/packages.xml`
 2. In a text editor, open the "packages.xml" file, located in the directory where you ran the command: `notepad packages.xml`
