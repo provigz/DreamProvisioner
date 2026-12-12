@@ -19,7 +19,7 @@ Here's two ways to run the provisioner:
 > [!IMPORTANT]
 > Doing this will overwrite your current ROM!
 >
-> If you want to preserve the current ROM (recommended in case it's a rare one), follow [Part 2](#part-2-running-the-provisioner) if it has the shell exploit (check by typing `reboot` and pressing Enter anywhere on the device), otherwise follow [Method 2](#method-2-browser-exploit-for-any-other-builds-without-root-or-shell-exploit)!
+> If you want to preserve the current ROM (recommended in case it's a [rare Android 1.0 build](https://androidvariants.miraheze.org/wiki/Android_1.0#List_of_known_builds) or a [rare Android 1.1 build](https://androidvariants.miraheze.org/wiki/Android_Petit_Four#List_of_known_builds)), follow [Part 2](#part-2-running-the-provisioner) if it has the shell exploit (check by typing `reboot` and pressing Enter anywhere on the device), otherwise follow [Method 2](#method-2-browser-exploit-for-any-other-builds-without-root-or-shell-exploit)!
 
 You will need [DREAIMG.nbh](http://archive.org/download/DREAIMG/DREAIMG.nbh), which is the file containing RC29 with Android 1.0.  
   
