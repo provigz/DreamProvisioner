@@ -36,7 +36,7 @@ RC29 or lower is required for this due to a root shell always being open, which 
 ### Part 2: Running the provisioner
 
 > [!NOTE]
-> You will need [Dream Provisioner](http://aguamarina.altervista.org/repo/dreamprovisioner.apk) to be downloaded on your PC.
+> You will need [Dream Provisioner](http://legacyapkhost.free.bg/dreamprovisioner.apk) to be downloaded on your PC.
 > 
 > You will also need a SIM card to be inserted into the device to bypass the initial "No SIM card" lock screen (a dummy, inactive one also works).
 
@@ -54,9 +54,9 @@ If your handset is running an Android 1.1/1.0 build which doesn't feature the sh
 
 1. In the setup screen, navigate to either the screen for creating or signing into a Google account. Find the "Additional" terms link at the bottom and press it.
 2. A webview showing a page that lists various languages should show up. Select one, regardless of which.
-3. A full browser should then open up. Press the "Menu" key, choose "Go to URL" and type out the URL to a publicly hosted "DreamProvisioner.apk". The official one is hosted at:
+3. A full browser should then open up. Press the "Menu" key, choose "Go to URL" and type out the URL to a publicly hosted "DreamProvisioner.apk". An up-to-date build of [@provigz's fork](https://github.com/provigz/DreamProvisioner) is hosted at:
 ```
-http://aguamarina.altervista.org/repo/dreamprovisioner.apk
+http://legacyapkhost.free.bg/dreamprovisioner.apk
 ```
 4. After the APK is downloaded, open it directly from the "Downloads" menu. Press "Settings" and then enable "Unknown sources", disregarding the warning. While in that settings screen, you could optionally go to "Development" and enable "USB debugging".
 5. Go back to "Downloads" and re-open the APK. Install the app.
